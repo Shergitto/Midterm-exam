@@ -1,0 +1,19 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <EditText android:id="@+id/is_edit_salary" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:hint="Salary" android:inputType="numberDecimal" app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+
+    <EditText android:id="@+id/is_edit_rent" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:hint="Rent" android:inputType="numberDecimal" app:layout_constraintTop_toBottomOf="@id/is_edit_salary" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+
+    <EditText android:id="@+id/is_edit_food" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:hint="Food" android:inputType="numberDecimal" app:layout_constraintTop_toBottomOf="@id/is_edit_rent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button android:id="@+id/is_btn_calculate" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Calculate" app:layout_constraintTop_toBottomOf="@id/is_edit_food" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
